@@ -2,12 +2,17 @@
 Visualising Neurosynth OCD data using Python
 =================================
 
- 	Author: Anna Sennikova
- 	Date of Completion: 19th of December
- 	Course: Programming For Psychologists
- 	Neurosynth concept: Obsessive-Compulsive Disorder (OCD)
- 	Link to data: https://neurosynth.org/analyses/terms/disorder%20ocd/ 
- 	Python version: 3.12.11
+Author: Anna Sennikova
+
+Date of Completion: 19th of December
+
+Course: Programming For Psychologists
+
+Neurosynth concept: Obsessive-Compulsive Disorder (OCD)
+
+Link to data: https://neurosynth.org/analyses/terms/disorder%20ocd/ 
+
+Python version: 3.12.11
 
 1.	**Description**
 
