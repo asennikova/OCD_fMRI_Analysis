@@ -3,7 +3,7 @@ Visualising Neurosynth OCD data using Python
 =================================
 
  	Author: Anna Sennikova
- 	Date of Completion: 20th of December
+ 	Date of Completion: 19th of December
  	Course: Programming For Psychologists
  	Neurosynth concept: Obsessive-Compulsive Disorder (OCD)
  	Link to data: https://neurosynth.org/analyses/terms/disorder%20ocd/ 
@@ -17,7 +17,7 @@ This project visualises 1) which brain regions are consistently active in studie
 
 _Brain map.png_  -  Plotted map of OCD-related neuroimaging findings.
 
-_OCD_brain.ipynb_  -  Main file with code, set up in Jupyter notebook.
+_OCD_map.ipynb_  -  Main file with code, set up in Jupyter notebook.
 
 _Z-scores distribution.png_  -  Histogram of voxels Z-scores.
 
