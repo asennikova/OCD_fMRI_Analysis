@@ -22,7 +22,7 @@ This project visualises 1) which brain regions are consistently active in studie
 
 _Brain map.png_  -  Plotted map of OCD-related neuroimaging findings.
 
-_Pull request.png_  -  Suggestion to peer's code with similar code.
+_Pull request.png_  -  Suggestion to peer's code.
 
 _OCD_map.ipynb_  -  Main file with code, set up in Jupyter notebook.
 
